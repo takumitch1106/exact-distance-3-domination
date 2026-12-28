@@ -1,0 +1,41 @@
+name: Verify Lean Proof
+
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  verify:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 30
+
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v6
+        with:
+          persist-credentials: false
+
+      - name: Install Lean 4.16.0
+        run: |
+          curl -fL --retry 3 \
+            https://releases.lean-lang.org/lean4/v4.16.0/lean-4.16.0-linux.tar.zst \
+            -o /tmp/lean.tar.zst
+          mkdir -p "$RUNNER_TEMP/lean"
+          tar --zstd -xf /tmp/lean.tar.zst \
+            -C "$RUNNER_TEMP/lean" --strip-components=1
+          echo "$RUNNER_TEMP/lean/bin" >> "$GITHUB_PATH"
+
+      - name: Check environment
+        run: |
+          lean --version
+          python3.12 --version
+
+      - name: Verify file integrity
+        run: sha256sum -c SHA256SUMS
+
+      - name: Verify all Lean proofs and Python tests
+        run: python3.12 verify.py
