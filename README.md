@@ -1,7 +1,7 @@
 # Exact-distance three domination on square grids
 
 **Request for independent verification · AI-generated proof candidate · Not peer reviewed**
-
+[![Verify Lean Proof](https://github.com/takumitch1106/exact-distance-3-domination/actions/workflows/verify.yml/badge.svg?branch=main)](https://github.com/takumitch1106/exact-distance-3-domination/actions/workflows/verify.yml)
 This repository contains a proposed Lean proof for the square-grid question in Section 5 of [Das, Das and Sadhukhan, Exact-Distance Domination in Grid Graphs](https://arxiv.org/abs/2607.29648). No claim of priority, independent human verification or journal acceptance is made.
 
 OpenAI ChatGPT generated the mathematical arguments, Lean sources, test programs and this summary in response to a request to investigate open problems. The build and test reports come from the same AI-assisted workflow. Human evaluation is still needed.
