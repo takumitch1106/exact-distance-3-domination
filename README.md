@@ -7,6 +7,22 @@ This repository contains a proposed Lean proof for the square-grid question in S
 
 OpenAI ChatGPT generated the mathematical arguments, Lean sources, test programs and this summary in response to a request to investigate open problems. The build and test reports come from the same AI-assisted workflow. Human evaluation is still needed.
 
+## Research manuscript
+
+📄 [Read the mathematical proof (PDF, Draft v8)](./grid3_v8.pdf)
+
+The manuscript presents the proposed mathematical argument,
+including the component classification, overlap accounting,
+periodic boundary analysis and asymptotic density bounds.
+
+**Research status**
+- Proposed density: 2/23
+- Lean formalization: Completed for the square-grid bounds
+- Automated verification: GitHub Actions
+- Independent human review: Pending
+- Publication status: Unpublished research draft
+
+Feedback, corrections and references to prior work are welcome.
 ## What to check first
 
 In [Grid3Walk.lean](Grid3Walk.lean), start with Adj, Walk and Shortest. Only four unit moves are allowed, with no wraparound. A walk of three steps is insufficient if a shorter walk exists. Admissible requires a witness only for an unselected vertex. Minimum uses duplicate-free lists and measures their length.
