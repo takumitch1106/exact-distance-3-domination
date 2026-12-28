@@ -1,5 +1,6 @@
 # Exact-distance three domination on square grids
 [![Verify Lean Proof](https://github.com/takumitch1106/exact-distance-3-domination/actions/workflows/verify.yml/badge.svg?branch=main)](https://github.com/takumitch1106/exact-distance-3-domination/actions/workflows/verify.yml)
+
 **Request for independent verification · AI-generated proof candidate · Not peer reviewed**
 
 This repository contains a proposed Lean proof for the square-grid question in Section 5 of [Das, Das and Sadhukhan, Exact-Distance Domination in Grid Graphs](https://arxiv.org/abs/2607.29648). No claim of priority, independent human verification or journal acceptance is made.
