@@ -1,0 +1,21 @@
+Checking Grid3Lower
+Checking Grid3Density
+Checking Grid3Audit
+Checking Grid3Walk
+Grid3Lower.lean matches
+Grid3Density.lean matches
+rooted configurations, deficient 1 1
+rooted configurations, deficient 2 16
+rooted configurations, deficient 3 30
+64 boundary cases passed
+1 1
+2 4
+3 4
+4 4
+5 4
+6 6
+7 7
+
+{'bars_boards': 46, 'closed_components': 24, 'cycle_boards': 24, 'diagonal': 5, 'dual_bonus_sites': 1233, 'endpoint': 4320, 'mark': 229, 'path_boards': 48, 'random_boards': 48, 'shared': 47, 'shared_boards': 48}
+
+PASS: clean Lean build, 219 axiom reports, two Python checks.

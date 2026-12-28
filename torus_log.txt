@@ -1,0 +1,1 @@
+{'bars_boards': 46, 'closed_components': 24, 'cycle_boards': 24, 'diagonal': 5, 'dual_bonus_sites': 1233, 'endpoint': 4320, 'mark': 229, 'path_boards': 48, 'random_boards': 48, 'shared': 47, 'shared_boards': 48}

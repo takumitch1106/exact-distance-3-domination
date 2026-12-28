@@ -1,0 +1,13 @@
+Grid3Lower.lean matches
+Grid3Density.lean matches
+rooted configurations, deficient 1 1
+rooted configurations, deficient 2 16
+rooted configurations, deficient 3 30
+64 boundary cases passed
+1 1
+2 4
+3 4
+4 4
+5 4
+6 6
+7 7
